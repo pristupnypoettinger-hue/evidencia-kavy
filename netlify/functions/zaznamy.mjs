@@ -26,7 +26,7 @@ export default async (req) => {
   if (body.action === "add") {
     const o = Number(body.o);
     const d = String(body.d || "");
-    if (!(o >= 1 && o <= 9) || !/^\d{4}-\d{2}-\d{2}$/.test(d)) return json({ error: "data" }, 400);
+    if (!(o >= 1 && o <= 10) || !/^\d{4}-\d{2}-\d{2}$/.test(d)) return json({ error: "data" }, 400);
     records.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), o, d });
   } else if (body.action === "del") {
     const i = records.findIndex((r) => r.id === body.id);
