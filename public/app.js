@@ -1,7 +1,7 @@
 {
 const OFFICES = [
   [1,'Kvalita'],[2,'M. Tomschitz'],[3,'Nákup'],[4,'Melichar'],[5,'Halo'],
-  [6,'Selucký'],[7,'Personálne'],[8,'Fakturácia'],[9,'Šimko']];
+  [6,'Selucký'],[7,'Personálne'],[8,'Fakturácia'],[9,'Šimko'],[10,'Laser']];
 const MES = ['január','február','marec','apríl','máj','jún','júl','august','september','október','november','december'];
 const MKR = ['jan','feb','mar','apr','máj','jún','júl','aug','sep','okt','nov','dec'];
 const API = '/api/zaznamy';
